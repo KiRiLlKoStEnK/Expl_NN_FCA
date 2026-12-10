@@ -1,0 +1,7 @@
+act,neuron,delta,extent_size,intent_size,purity,dom_class,base_rate
+tanh,n13,zero,71,1,0.366,2,0.357
+tanh,n13,mean,71,1,0.366,2,0.357
+tanh,n13,median,76,1,0.355,2,0.357
+tanh,n13,q25,107,2,0.327,2,0.357
+tanh,n13,q75,25,1,0.56,7,0.135
+tanh,n13,pn_median,85,1,0.353,2,0.357

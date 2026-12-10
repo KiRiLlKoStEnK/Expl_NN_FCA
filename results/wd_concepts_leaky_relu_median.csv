@@ -1,0 +1,51 @@
+intent,intent_size,support,extent
+n2 & n3 & n10 & n11 & n12 & n14 & n17 & n18 & n19 & n20 & n24 & n26 & n28 & n29 & n30 & n31 & ~n0 & ~n1 & ~n4 & ~n5 & ~n6 & ~n7 & ~n8 & ~n9 & ~n13 & ~n15 & ~n16 & ~n21 & ~n22 & ~n23 & ~n25 & ~n27,32,0.167,class_1
+n1 & n4 & n8 & n11 & n12 & n13 & n14 & n16 & n19 & n21 & n23 & n25 & n26 & n28 & n30 & n31 & ~n0 & ~n2 & ~n3 & ~n5 & ~n6 & ~n7 & ~n9 & ~n10 & ~n15 & ~n17 & ~n18 & ~n20 & ~n22 & ~n24 & ~n27 & ~n29,32,0.167,class_2
+~n0 & ~n5 & ~n6 & ~n7 & ~n9 & n11 & n12 & n14 & ~n15 & n19 & ~n22 & n26 & ~n27 & n28 & n30 & n31,16,0.333,class_1 & class_2
+n1 & n4 & n5 & n6 & n10 & n11 & n13 & n14 & n18 & n20 & n25 & n26 & n27 & n31 & ~n0 & ~n2 & ~n3 & ~n7 & ~n8 & ~n9 & ~n12 & ~n15 & ~n16 & ~n17 & ~n19 & ~n21 & ~n22 & ~n23 & ~n24 & ~n28 & ~n29 & ~n30,32,0.167,class_3
+~n0 & ~n7 & ~n8 & ~n9 & n10 & n11 & n14 & ~n15 & ~n16 & n18 & n20 & ~n21 & ~n22 & ~n23 & n26 & n31,16,0.333,class_1 & class_3
+~n0 & n1 & ~n2 & ~n3 & n4 & ~n7 & ~n9 & n11 & n13 & n14 & ~n15 & ~n17 & ~n22 & ~n24 & n25 & n26 & ~n29 & n31,18,0.333,class_2 & class_3
+~n0 & ~n7 & ~n9 & n11 & n14 & ~n15 & ~n22 & n26 & n31,9,0.5,class_1 & class_2 & class_3
+n1 & n3 & n7 & n8 & n9 & n13 & n15 & n17 & n21 & n22 & n27 & n28 & n31 & ~n0 & ~n2 & ~n4 & ~n5 & ~n6 & ~n10 & ~n11 & ~n12 & ~n14 & ~n16 & ~n18 & ~n19 & ~n20 & ~n23 & ~n24 & ~n25 & ~n26 & ~n29 & ~n30,32,0.167,class_5
+~n0 & n3 & ~n4 & ~n5 & ~n6 & ~n16 & n17 & ~n23 & ~n25 & n28 & n31,11,0.333,class_1 & class_5
+~n0 & n1 & ~n2 & ~n5 & ~n6 & n8 & ~n10 & n13 & ~n18 & ~n20 & n21 & ~n24 & n28 & ~n29 & n31,15,0.333,class_2 & class_5
+~n0 & ~n5 & ~n6 & n28 & n31,5,0.5,class_1 & class_2 & class_5
+~n0 & n1 & ~n2 & ~n12 & n13 & ~n16 & ~n19 & ~n23 & ~n24 & n27 & ~n29 & ~n30 & n31,13,0.333,class_3 & class_5
+~n0 & ~n16 & ~n23 & n31,4,0.5,class_1 & class_3 & class_5
+~n0 & n1 & ~n2 & n13 & ~n24 & ~n29 & n31,7,0.5,class_2 & class_3 & class_5
+~n0 & n31,2,0.667,class_1 & class_2 & class_3 & class_5
+n0 & n2 & n5 & n6 & n9 & n10 & n16 & n20 & n21 & n22 & n27 & ~n1 & ~n3 & ~n4 & ~n7 & ~n8 & ~n11 & ~n12 & ~n13 & ~n14 & ~n15 & ~n17 & ~n18 & ~n19 & ~n23 & ~n24 & ~n25 & ~n26 & ~n28 & ~n29 & ~n30 & ~n31,32,0.167,class_6
+~n1 & n2 & ~n4 & ~n7 & ~n8 & n10 & ~n13 & ~n15 & n20 & ~n23 & ~n25,11,0.333,class_1 & class_6
+~n3 & ~n7 & ~n15 & n16 & ~n17 & ~n18 & n21 & ~n24 & ~n29,9,0.333,class_2 & class_6
+~n15 & ~n7,2,0.667,class_1 & class_2 & class_3 & class_6
+~n3 & n5 & n6 & ~n7 & ~n8 & n10 & ~n12 & ~n15 & ~n17 & ~n19 & n20 & ~n23 & ~n24 & n27 & ~n28 & ~n29 & ~n30,17,0.333,class_3 & class_6
+~n7 & ~n8 & n10 & ~n15 & n20 & ~n23,6,0.5,class_1 & class_3 & class_6
+~n3 & ~n7 & ~n15 & ~n17 & ~n24 & ~n29,6,0.5,class_2 & class_3 & class_6
+~n4 & n9 & ~n11 & ~n12 & ~n14 & ~n18 & ~n19 & n21 & n22 & ~n23 & ~n24 & ~n25 & ~n26 & n27 & ~n29 & ~n30,16,0.333,class_5 & class_6
+~n25 & ~n4 & ~n23,3,0.5,class_1 & class_5 & class_6
+~n24 & ~n18 & ~n29 & n21,4,0.5,class_2 & class_5 & class_6
+,0,1.0,class_1 & class_2 & class_3 & class_5 & class_6 & class_7
+~n12 & ~n19 & ~n23 & ~n24 & n27 & ~n29 & ~n30,7,0.5,class_3 & class_5 & class_6
+~n23,1,0.667,class_1 & class_3 & class_5 & class_6
+~n24 & ~n29,2,0.667,class_2 & class_3 & class_5 & class_6
+n0 & n4 & n6 & n7 & n8 & n9 & n15 & n16 & n17 & n19 & n22 & n23 & n24 & n25 & n29 & ~n1 & ~n2 & ~n3 & ~n5 & ~n10 & ~n11 & ~n12 & ~n13 & ~n14 & ~n18 & ~n20 & ~n21 & ~n26 & ~n27 & ~n28 & ~n30 & ~n31,32,0.167,class_7
+~n1 & ~n5 & ~n13 & n17 & n19 & ~n21 & n24 & ~n27 & n29,9,0.333,class_1 & class_7
+~n2 & ~n3 & n4 & ~n5 & n8 & ~n10 & n16 & ~n18 & n19 & ~n20 & n23 & n25 & ~n27,13,0.333,class_2 & class_7
+~n27 & n19 & ~n5,3,0.5,class_1 & class_2 & class_7
+~n2 & ~n3 & n4 & n6 & ~n12 & ~n21 & n25 & ~n28 & ~n30,9,0.333,class_3 & class_7
+~n21,1,0.5,class_1 & class_3 & class_7
+n25 & ~n2 & ~n3 & n4,4,0.5,class_2 & class_3 & class_7
+~n2 & ~n5 & n7 & n8 & n9 & ~n10 & ~n11 & ~n12 & ~n14 & n15 & n17 & ~n18 & ~n20 & n22 & ~n26 & ~n30,16,0.333,class_5 & class_7
+n17 & ~n5,2,0.5,class_1 & class_5 & class_7
+~n2 & ~n5 & n8 & ~n10 & ~n18 & ~n20,6,0.5,class_2 & class_5 & class_7
+~n5,1,0.667,class_1 & class_2 & class_5 & class_7
+~n2 & ~n12 & ~n30,3,0.5,class_3 & class_5 & class_7
+~n2,1,0.667,class_2 & class_3 & class_5 & class_7
+n0 & ~n1 & ~n3 & n6 & n9 & ~n11 & ~n12 & ~n13 & ~n14 & n16 & ~n18 & n22 & ~n26 & ~n28 & ~n30 & ~n31,16,0.333,class_6 & class_7
+~n1 & ~n13,2,0.5,class_1 & class_6 & class_7
+n16 & ~n18 & ~n3,3,0.5,class_2 & class_6 & class_7
+~n3 & n6 & ~n12 & ~n28 & ~n30,5,0.5,class_3 & class_6 & class_7
+~n3,1,0.667,class_2 & class_3 & class_6 & class_7
+n9 & ~n11 & ~n12 & ~n14 & ~n18 & n22 & ~n26 & ~n30,8,0.5,class_5 & class_6 & class_7
+~n18,1,0.667,class_2 & class_5 & class_6 & class_7
+~n12 & ~n30,2,0.667,class_3 & class_5 & class_6 & class_7

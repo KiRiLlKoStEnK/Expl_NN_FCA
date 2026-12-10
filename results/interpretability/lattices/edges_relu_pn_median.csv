@@ -1,0 +1,7 @@
+tag,src,dst,src_intent_size,dst_intent_size,edge_weight
+relu_pn_median,19,65,1,2,0.268
+relu_pn_median,19,96,1,2,0.48
+relu_pn_median,19,97,1,2,0.054
+relu_pn_median,34,93,1,2,0.268
+relu_pn_median,34,155,1,2,0.087
+relu_pn_median,64,126,1,2,0.124

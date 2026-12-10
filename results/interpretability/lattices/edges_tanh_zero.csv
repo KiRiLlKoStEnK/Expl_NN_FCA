@@ -1,0 +1,4 @@
+tag,src,dst,src_intent_size,dst_intent_size,edge_weight
+tanh_zero,43,87,3,5,0.549
+tanh_zero,43,197,3,4,0.22
+tanh_zero,107,223,3,4,0.049

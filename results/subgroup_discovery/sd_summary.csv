@@ -1,0 +1,6 @@
+tag,act,dO,role,n_feat_neuron,n_neuron_class,n_feat_class
+tanh_zero,tanh,zero,paper-baseline,50,30,15
+leaky_relu_median,leaky_relu,median,best-empirical,50,30,15
+relu_pn_median,relu,pn_median,relu-contrast,50,30,15
+swish_pn_median,swish,pn_median,swish-contrast,50,30,15
+elu_zero,elu,zero,elu-baseline,50,30,15

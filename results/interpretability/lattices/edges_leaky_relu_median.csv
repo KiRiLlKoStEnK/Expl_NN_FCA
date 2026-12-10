@@ -1,0 +1,12 @@
+tag,src,dst,src_intent_size,dst_intent_size,edge_weight
+leaky_relu_median,18,32,3,4,0.78
+leaky_relu_median,18,91,3,5,0.261
+leaky_relu_median,26,112,2,3,0.136
+leaky_relu_median,32,131,4,5,0.009
+leaky_relu_median,74,165,3,4,0.09
+leaky_relu_median,74,194,3,4,0.068
+leaky_relu_median,74,232,3,4,0.673
+leaky_relu_median,89,131,4,5,0.302
+leaky_relu_median,112,169,3,4,0.399
+leaky_relu_median,135,194,3,4,0.115
+leaky_relu_median,153,253,3,4,0.096

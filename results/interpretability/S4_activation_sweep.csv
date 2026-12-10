@@ -1,0 +1,6 @@
+act,neuron,extent_size,intent_size,purity,dom_class
+tanh,n13,71,1,0.366,2
+leaky_relu,n21,108,1,0.37,1
+relu,n21,107,1,0.364,1
+swish,n13,102,1,0.343,2
+elu,n13,90,1,0.333,2

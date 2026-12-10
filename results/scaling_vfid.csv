@@ -1,0 +1,11 @@
+act,metric,bb_acc,v_fid,v_acc
+relu,cosine,0.6977,0.8372,0.6279
+relu,euclidean,0.6977,0.6977,0.6279
+tanh,cosine,0.6977,0.8605,0.6512
+tanh,euclidean,0.6977,0.814,0.6977
+swish,cosine,0.6744,0.7907,0.6512
+swish,euclidean,0.6744,0.6744,0.6047
+leaky_relu,cosine,0.7442,0.7674,0.6047
+leaky_relu,euclidean,0.7442,0.5814,0.5814
+elu,cosine,0.6977,0.7442,0.6279
+elu,euclidean,0.6977,0.7209,0.6047

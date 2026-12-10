@@ -1,0 +1,24 @@
+digraph lattice {
+  rankdir=BT;
+  node [shape=box, style="rounded,filled", fontsize=8];
+  c18 [label="[1|p=0.50|sup=0.65]\nn10\nn18\nn26", fillcolor="#21919e"];
+  c26 [label="[1|p=0.52|sup=0.63]\nn11\nn18", fillcolor="#21919e"];
+  c32 [label="[1|p=0.50|sup=0.60]\nn10\nn18\nn26\n~n7", fillcolor="#21919e"];
+  c74 [label="[1|p=0.56|sup=0.54]\nn10\nn26\n~n3", fillcolor="#21919e"];
+  c89 [label="[1|p=0.50|sup=0.51]\nn10\nn20\nn26\n~n7", fillcolor="#21919e"];
+  c91 [label="[1|p=0.50|sup=0.51]\nn10\nn18\nn26\n~n2\n…", fillcolor="#21919e"];
+  c112 [label="[1|p=0.57|sup=0.49]\nn11\nn18\n~n23", fillcolor="#21919e"];
+  c127 [label="[2|p=0.50|sup=0.47]\nn18\nn22\nn31", fillcolor="#bec26a"];
+  c131 [label="[1|p=0.55|sup=0.47]\nn10\nn18\nn20\nn26\n…", fillcolor="#21919e"];
+  c135 [label="[1|p=0.50|sup=0.47]\nn10\nn26\n~n28", fillcolor="#21919e"];
+  c153 [label="[1|p=0.53|sup=0.44]\nn21\n~n2\n~n7", fillcolor="#21919e"];
+  c165 [label="[1|p=0.63|sup=0.44]\nn10\nn26\n~n3\n~n17", fillcolor="#21919e"];
+  c169 [label="[1|p=0.53|sup=0.44]\nn11\nn14\nn18\n~n23", fillcolor="#21919e"];
+  c185 [label="[2|p=0.50|sup=0.42]\nn29\n~n21", fillcolor="#bec26a"];
+  c186 [label="[2|p=0.50|sup=0.42]\nn11\nn14\n~n21", fillcolor="#bec26a"];
+  c194 [label="[1|p=0.56|sup=0.42]\nn10\nn26\n~n3\n~n28", fillcolor="#21919e"];
+  c221 [label="[1|p=0.53|sup=0.40]\nn20\nn29\n~n7\n~n8\n…", fillcolor="#21919e"];
+  c232 [label="[1|p=0.53|sup=0.40]\nn10\nn26\n~n3\n~n15", fillcolor="#21919e"];
+  c237 [label="[2|p=0.56|sup=0.37]\nn17\nn31", fillcolor="#bec26a"];
+  c253 [label="[1|p=0.50|sup=0.37]\nn21\nn31\n~n2\n~n7", fillcolor="#21919e"];
+}

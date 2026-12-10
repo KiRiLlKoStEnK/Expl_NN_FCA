@@ -1,0 +1,5 @@
+act,dO,dW,role,n_total_concepts,n_candidates,n_pure,n_alpha_weak,n_selected,coverage,avg_intent,avg_support,avg_purity,avg_stability,n_implications,n_concepts_W
+swish,pn_median,zero,primary,1558,293,0,293,20,0.977,2.4,0.44,0.581,0.0,1426,49
+tanh,zero,zero,baseline,1310,83,0,83,20,0.977,3.85,0.437,0.524,0.0,1712,49
+relu,pn_median,zero,relu_contrast,1053,155,0,155,20,0.953,1.95,0.438,0.546,0.0,1550,51
+leaky_relu,median,zero,leaky_balance,1876,98,0,98,20,0.953,3.5,0.472,0.528,0.0,1653,50

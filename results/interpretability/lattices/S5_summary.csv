@@ -1,0 +1,5 @@
+tag,n_concepts,n_edges,density,avg_edge_weight
+tanh_zero,20,3,0.016,0.273
+leaky_relu_median,20,11,0.058,0.266
+relu_pn_median,20,6,0.032,0.214
+swish_pn_median,20,19,0.1,0.149

@@ -1,0 +1,5 @@
+act,dO,rss_before_MB,rss_after_MB,delta_MB
+swish,pn_median,570.6,875.1,304.5
+tanh,zero,882.2,1161.3,279.1
+relu,pn_median,1161.3,1294.7,133.4
+leaky_relu,median,1296.5,1789.7,493.2

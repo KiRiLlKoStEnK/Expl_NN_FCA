@@ -1,0 +1,28 @@
+digraph lattice {
+  rankdir=BT;
+  node [shape=box, style="rounded,filled", fontsize=8];
+  edge [fontsize=7];
+  c19 [label="[1|p=0.52|s=0.63]\nn18\nn26\n~n9\n~n15\n…", fillcolor="#F28E2B"];
+  c27 [label="[1|p=0.52|s=0.58]\nn14\nn18\n~n7\n~n16", fillcolor="#F28E2B"];
+  c43 [label="[2|p=0.52|s=0.54]\n~n16\n~n20\n~n24", fillcolor="#E15759"];
+  c54 [label="[1|p=0.50|s=0.51]\nn26\nn29\n~n8\n~n15\n…", fillcolor="#F28E2B"];
+  c59 [label="[1|p=0.59|s=0.51]\nn26\n~n9\n~n13\n~n15\n…", fillcolor="#F28E2B"];
+  c87 [label="[2|p=0.50|s=0.47]\nn18\nn26\n~n16\n~n20\n…", fillcolor="#E15759"];
+  c107 [label="[1|p=0.53|s=0.44]\nn29\n~n8\n~n31", fillcolor="#F28E2B"];
+  c117 [label="[2|p=0.50|s=0.42]\nn17\nn29\n~n20\n~n24", fillcolor="#E15759"];
+  c120 [label="[2|p=0.50|s=0.42]\nn19\n~n16\n~n24", fillcolor="#E15759"];
+  c129 [label="[1|p=0.56|s=0.42]\nn29\n~n5\n~n16", fillcolor="#F28E2B"];
+  c136 [label="[2|p=0.53|s=0.40]\nn19\n~n20\n~n24", fillcolor="#E15759"];
+  c152 [label="[2|p=0.53|s=0.40]\nn31\n~n16\n~n24", fillcolor="#E15759"];
+  c157 [label="[1|p=0.59|s=0.40]\nn29\n~n16\n~n31", fillcolor="#F28E2B"];
+  c162 [label="[1|p=0.53|s=0.40]\nn29\n~n5\n~n24", fillcolor="#F28E2B"];
+  c164 [label="[2|p=0.53|s=0.40]\nn1\nn29\n~n8\n~n24", fillcolor="#E15759"];
+  c181 [label="[2|p=0.50|s=0.37]\nn1\nn29\n~n10\n~n24", fillcolor="#E15759"];
+  c194 [label="[2|p=0.50|s=0.37]\nn1\nn29\n~n4\n~n10", fillcolor="#E15759"];
+  c197 [label="[2|p=0.50|s=0.37]\n~n16\n~n20\n~n23\n~n24", fillcolor="#E15759"];
+  c198 [label="[1|p=0.50|s=0.37]\nn26\n~n1\n~n9\n~n15\n…", fillcolor="#F28E2B"];
+  c223 [label="[1|p=0.53|s=0.35]\nn29\n~n8\n~n27\n~n31", fillcolor="#F28E2B"];
+  c43 -> c87 [label="0.55", penwidth=1.3];
+  c43 -> c197 [label="0.22", penwidth=1.1];
+  c107 -> c223 [label="0.05", penwidth=1.0];
+}
